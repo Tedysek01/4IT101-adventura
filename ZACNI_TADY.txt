@@ -1,0 +1,52 @@
+============================================================
+  ADVENTURA - NOC NA ŽIŽKOVĚ
+  Semestrálka 4IT101, Tadeáš Raška
+============================================================
+
+CO V TÉTO SLOŽCE NAJDEŠ
+-----------------------
+
+ZACNI_TADY.txt          ← tenhle soubor
+
+pro-InSIS.zip           ← nahraj tohle do odevzdávárny
+adventura.jar           ← spustitelná hra (dvojklik nebo terminál)
+hra.txt                 ← vstup pro automatické hraní
+vystup.txt              ← ukázkový výstup z auto-hraní
+
+obhajoba/               ← materiály k obhajobě
+    javadoc/index.html        ← HTML dokumentace kódu
+
+dokumentace/            ← texty pro lidi
+    zadani.docx               ← zadání hry (mapa, walkthrough)
+    prirucka-pro-hrace.docx   ← jak hru hrát
+    README.TXT                ← základní info o projektu
+
+zdrojaky/               ← kód, pokud chceš hloubat
+    src/                      ← Java zdrojáky
+    tests/                    ← JUnit testy
+    pom.xml                   ← Maven konfigurace
+    vystup.txt                ← výstup z testovacího hraní
+
+
+JAK HRU SPUSTIT
+---------------
+
+V terminálu v této složce:
+    java -jar adventura.jar              (interaktivně)
+    java -jar adventura.jar hra.txt      (auto-hraní)
+
+
+JAK SESTAVIT ZE ZDROJÁKŮ
+------------------------
+
+V zdrojaky/ je Maven projekt:
+    cd zdrojaky
+    mvn clean package
+    java -jar target/adventura.jar
+
+
+PROJEKT V IDE
+-------------
+
+Originál: /Users/mac/IdeaProjects/adventura/
+Tahle složka je čistá kopie pro odevzdání do InSIS.

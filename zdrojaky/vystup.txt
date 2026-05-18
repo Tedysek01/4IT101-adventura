@@ -1,0 +1,161 @@
+=== NOC NA ŽIŽKOVĚ ===
+
+Je půlnoc, stojíš v baru U Vystřelenýho Oka.
+Celý večer jsi předstíral, že tě baví small talk.
+Teď chceš jediný - domů do postele.
+Problém je, že Žižkov v noci má jiné plány.
+
+=== JAK HRÁT ===
+Piš příkazy a stiskni Enter. Příkazy:
+  jdi <místo>      - jdi někam (např. 'jdi ulice_pred_barem')
+  seber <věc>      - seber předmět (např. 'seber klice')
+  poloz <věc>      - polož předmět z batohu
+  inventar         - co máš v batohu
+  vypis <co>       - vypiš stav (např. 'vypis prostor' nebo 'vypis batoh')
+  promluv <osoba>  - mluv s postavou (např. 'promluv kebabar')
+  pouzij <věc>     - použi předmět (např. 'pouzij klice')
+  odmitni          - odmítni něčí nabídku
+  napoveda         - zobrazí nápovědu a tipy
+  konec            - ukončí hru
+
+TIP: Podívej se, co je v místnosti (věci, východy, postavy)
+     a reaguj na to. Začni tím, že sebereš klíče ze stolu!
+
+Bar U Vystřelenýho Oka. Hluk, smích, na pódiu někdo zpívá karaoke.
+Celý večer jsi předstíral, že tě baví small talk.
+Na stole před tebou leží klíče od bytu. Bez nich se domů nedostaneš.
+Východy: ulice_pred_barem
+Vidíš: klice, barovy_stul
+> vypis prostor
+
+Bar U Vystřelenýho Oka. Hluk, smích, na pódiu někdo zpívá karaoke.
+Celý večer jsi předstíral, že tě baví small talk.
+Na stole před tebou leží klíče od bytu. Bez nich se domů nedostaneš.
+Východy: ulice_pred_barem
+Vidíš: klice, barovy_stul
+
+> seber klice
+
+Sebral jsi: klice.
+
+> vypis batoh
+
+Batoh (1/4): V batohu máš: klice
+
+> jdi ulice_pred_barem
+
+Ulice před barem. Studený noční vzduch ti konečně dává naději,
+že se dostaneš domů. Ticho, jen vzdálený hluk z baru.
+Východy: bar, krizovatka_flora
+
+> jdi krizovatka_flora
+
+Křižovatka u Flory. Taxikář postává u auta a dívá se na tebe.
+Asi vypadáš dostatečně zoufale. Tvář ti zezelenala v záři semaforu.
+Východy: nocni_kebab, ulice_pred_barem
+Postavy: taxikar
+
+> jdi nocni_kebab
+
+Noční kebab. Fluorescenční světla, pach grilovanýho masa,
+a kebabář, kterej vypadá, že tu stojí od začátku času.
+Na pultu leží zapomenutá powerbanka. Tvůj telefon má dvě procenta.
+Východy: krizovatka_flora, tramvajova_zastavka
+Vidíš: powerbank
+Postavy: kebabar
+
+> seber powerbank
+
+Sebral jsi: powerbank.
+
+> promluv kebabar
+
+Kebabář: "Hele brácho, vypadáš špatně. Tady máš kebab zadarmo."
+Na pult položil kebab.
+
+> seber kebab
+
+Sebral jsi: kebab.
+
+> vypis batoh
+
+Batoh (3/4): V batohu máš: powerbank, kebab, klice
+
+> jdi tramvajova_zastavka
+
+Tramvajová zastávka. Na tabuli svítí: 'Výluka - náhradní doprava nejede.'
+Samozřejmě. Budeš muset jít pěšky přes temnou uličku.
+A bez nabitého telefonu tam neuvidíš na špičku nosu.
+Východy: nocni_kebab, temna_ulicka
+Vidíš: automat_na_jizdenky
+
+> jdi temna_ulicka
+
+Temná ulička. Zkratka přes Žižkov. Díky powerbanku svítíš
+telefonem a vidíš cestu mezi graffiti a kontejnery.
+Východy: tramvajova_zastavka, okraj_vitkova
+
+> jdi okraj_vitkova
+
+Okraj Vítkova. Památník tiše trčí do nebe.
+Na lavičce sedí opilec a huhlá si něco pro sebe. Mumlá cosi o cigaretách
+a o tom, že má hlad. Stojí přesně v cestě dál.
+Východy: temna_ulicka, parukarka
+Postavy: opilec
+
+> promluv opilec
+
+Opilec: "Nemáš cigá... moment, to je kebab? Dej sem!"
+Vzal ti kebab z batohu a spokojeně žvýká. Cesta je volná.
+
+> jdi parukarka
+
+Hospoda Na Parukářce. Zevnitř se line světlo a smích.
+U vchodu stojí tvůj kamarád a mává na tebe.
+"Hééj! Pojď dovnitř na jedno!" - jeho úsměv je až moc široký.
+Něco ti říká, že kdyby ses s ním dal do řeči, do rána se odtud nedostaneš.
+Bude lepší ho slušně odmítnout.
+Východy: nocni_potraviny, okraj_vitkova
+Postavy: kamarad
+
+> odmitni
+
+"Ne dík, já fakt jdu domů."
+Kamarád se tváří zklamaně: "Ty jsi takovej nudnej..."
+Ale nechá tě jít. Konečně.
+
+> jdi nocni_potraviny
+
+Noční potraviny. Zářivky bzučí, regály plné instantních polévek
+a energiťáků. Na poličce leží zapomenutá sluchátka a voda.
+Východy: schody, parukarka
+Vidíš: voda, sluchatka
+Postavy: prodavac
+
+> jdi schody
+
+Stoupání po schodech. Nekonečný kopec nahoru. Nohy bolí,
+ale domov je blízko. Každej schod krok blíž k posteli.
+Východy: nocni_potraviny, tvoje_ulice
+
+> jdi tvoje_ulice
+
+Tvoje ulice. Znáš tu každou díru v chodníku.
+Dveře do baráku jsou na dohled. Skoro tam.
+Východy: schody, byt
+
+> jdi byt
+
+Stojíš před dveřmi svýho bytu. Konečně.
+V kapse cítíš studené klíče. Zbývá je jen použít.
+Východy: tvoje_ulice
+
+> pouzij klice
+
+Otáčíš klíčem v zámku. Cvak. Dveře se otevřou.
+Padáš na postel, ani si nesundáš boty.
+Žižkov v noci poražen. Vyhrál jsi.
+
+
+=== VYHRÁL JSI! ===
+Jsi doma. Žižkov v noci poražen. Dobrou noc.

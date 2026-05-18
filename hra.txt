@@ -1,0 +1,21 @@
+vypis prostor
+seber klice
+vypis batoh
+jdi ulice_pred_barem
+jdi krizovatka_flora
+jdi nocni_kebab
+seber powerbank
+promluv kebabar
+seber kebab
+vypis batoh
+jdi tramvajova_zastavka
+jdi temna_ulicka
+jdi okraj_vitkova
+promluv opilec
+jdi parukarka
+odmitni
+jdi nocni_potraviny
+jdi schody
+jdi tvoje_ulice
+jdi byt
+pouzij klice

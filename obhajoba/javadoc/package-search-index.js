@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"cz.vse.adventura"},{"l":"cz.vse.adventura.logika"},{"l":"cz.vse.adventura.uiText"}];updateSearchResults();
